@@ -24,6 +24,9 @@ export const metadata: Metadata = {
   verification: {
     google: siteConfig.googleSiteVerification,
   },
+  other: {
+    "google-adsense-account": "ca-pub-3559408737516343",
+  },
 };
 
 export const viewport: Viewport = {
